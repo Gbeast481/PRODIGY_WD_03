@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-panel" aria-labelledby="game-title">
+      <div class="top-bar">
+        <div>
+          <p class="eyebrow">Classic board game</p>
+          <h1 id="game-title">Tic-Tac-Toe</h1>
+        </div>
+        <button class="icon-button" id="reset-button" type="button" aria-label="Reset game" title="Reset game">
+          &#8635;
+        </button>
+      </div>
+
+      <div class="mode-switch" role="group" aria-label="Choose game mode">
+        <button class="mode-button active" type="button" data-mode="friend">2 Players</button>
+        <button class="mode-button" type="button" data-mode="ai">Vs AI</button>
+      </div>
+
+      <div class="scoreboard" aria-label="Scoreboard">
+        <div class="score-tile">
+          <span class="score-label">X</span>
+          <strong id="x-score">0</strong>
+        </div>
+        <div class="score-tile">
+          <span class="score-label">Draws</span>
+          <strong id="draw-score">0</strong>
+        </div>
+        <div class="score-tile">
+          <span class="score-label">O</span>
+          <strong id="o-score">0</strong>
+        </div>
+      </div>
+
+      <p class="status" id="status" aria-live="polite">Player X's turn</p>
+
+      <div class="board" id="board" role="grid" aria-label="Tic-tac-toe board">
+        <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 1" data-index="0"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 2" data-index="1"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 3" data-index="2"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 1" data-index="3"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 2" data-index="4"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 3" data-index="5"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 1" data-index="6"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 2" data-index="7"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 3" data-index="8"></button>
+      </div>
+
+      <div class="actions">
+        <button class="primary-button" id="new-round-button" type="button">New round</button>
+        <button class="secondary-button" id="clear-score-button" type="button">Clear score</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
